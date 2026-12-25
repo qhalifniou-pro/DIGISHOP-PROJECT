@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ORD-MY2LGQSI-FED0",
+    "createdAt": "2026-12-25T06:13:15.042Z",
+    "status": "pending",
+    "customer": {
+      "name": "hAKLIO",
+      "email": "asdsadsad@gmail.com",
+      "whatsapp": "085762799284"
+    },
+    "items": [
+      {
+        "productId": "p5",
+        "name": "Source Code Aplikasi Kasir Web",
+        "price": 150000,
+        "qty": 1,
+        "subtotal": 150000
+      }
+    ],
+    "total": 150000,
+    "paymentMethod": "QRIS",
+    "note": "assa"
+  }
+]

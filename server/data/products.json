@@ -1,0 +1,80 @@
+[
+  {
+    "id": "p1",
+    "name": "Template Website Portfolio",
+    "category": "Template",
+    "price": 75000,
+    "originalPrice": 120000,
+    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80&auto=format&fit=crop",
+    "description": "Template website portfolio modern, responsif, dan mudah dikustomisasi. Cocok untuk freelancer, desainer, dan developer.",
+    "features": ["File HTML/CSS/JS", "Desain responsif", "Dokumentasi lengkap", "Gratis update minor"],
+    "format": "ZIP (HTML/CSS/JS)",
+    "size": "4.2 MB",
+    "badge": "Best Seller"
+  },
+  {
+    "id": "p2",
+    "name": "Paket Icon UI Premium (500+)",
+    "category": "Aset Desain",
+    "price": 50000,
+    "originalPrice": 90000,
+    "image": "https://images.unsplash.com/photo-1618005198919-d3d4b5a92ead?w=800&q=80&auto=format&fit=crop",
+    "description": "Koleksi 500+ icon UI premium dengan gaya konsisten. Tersedia dalam format SVG dan PNG untuk kebutuhan web maupun aplikasi.",
+    "features": ["500+ icon", "Format SVG & PNG", "Siap untuk web & app", "Lisensi komersial"],
+    "format": "ZIP (SVG/PNG)",
+    "size": "28 MB",
+    "badge": "Populer"
+  },
+  {
+    "id": "p3",
+    "name": "E-Book Panduan Bisnis Digital",
+    "category": "E-Book",
+    "price": 65000,
+    "originalPrice": 100000,
+    "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=800&q=80&auto=format&fit=crop",
+    "description": "Panduan praktis membangun bisnis produk digital dari nol. Berisi strategi, contoh, dan langkah aksi yang bisa langsung diterapkan.",
+    "features": ["120+ halaman", "Format PDF", "Studi kasus nyata", "Checklist aksi"],
+    "format": "PDF",
+    "size": "12 MB",
+    "badge": "Baru"
+  },
+  {
+    "id": "p4",
+    "name": "Preset Lightroom Mobile (20 Pack)",
+    "category": "Preset",
+    "price": 45000,
+    "originalPrice": 80000,
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80&auto=format&fit=crop",
+    "description": "20 preset Lightroom Mobile untuk membuat foto lebih estetik dalam sekali klik. Cocok untuk konten Instagram dan personal branding.",
+    "features": ["20 preset", "Kompatibel iOS & Android", "Panduan install", "Hasil natural"],
+    "format": "DNG/XMP",
+    "size": "6 MB",
+    "badge": "Favorit"
+  },
+  {
+    "id": "p5",
+    "name": "Source Code Aplikasi Kasir Web",
+    "category": "Source Code",
+    "price": 150000,
+    "originalPrice": 250000,
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&q=80&auto=format&fit=crop",
+    "description": "Source code aplikasi kasir berbasis web. Fitur produk, transaksi, dan laporan sederhana. Cocok untuk belajar atau dasar proyek.",
+    "features": ["Source code lengkap", "Mudah dikembangkan", "Struktur rapi", "Panduan setup"],
+    "format": "ZIP (Source Code)",
+    "size": "18 MB",
+    "badge": "Hot"
+  },
+  {
+    "id": "p6",
+    "name": "Paket Font Display Kreatif",
+    "category": "Aset Desain",
+    "price": 55000,
+    "originalPrice": 95000,
+    "image": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&q=80&auto=format&fit=crop",
+    "description": "Koleksi font display untuk kebutuhan poster, branding, dan media sosial. Memberi karakter kuat pada desain Anda.",
+    "features": ["10 font display", "Format OTF/TTF", "Lisensi komersial", "Multibahasa"],
+    "format": "ZIP (OTF/TTF)",
+    "size": "9 MB",
+    "badge": "Baru"
+  }
+]
